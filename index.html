@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple personal student portfolio website.">
+  <title>Student Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">My Portfolio</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        Menu
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <p class="eyebrow">Student Portfolio</p>
+        <h1>Welcome to My Portfolio</h1>
+        <p class="hero-text">
+          I am a computer science student learning web development, programming,
+          and modern information technology tools.
+        </p>
+        <a class="button" href="#contact">Contact Me</a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          My name is <strong>Your Name</strong>. I study cybersecurity at Air
+          University and am interested in building useful, accessible websites.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <h2>Education</h2>
+        <article class="card">
+          <h3>Bachelor of Science in Cybersecurity</h3>
+          <p>Air University, Bahu Campus, Shorkot Cantt.</p>
+          <p>Course: Application of Information and Communication Technology (CS181L)</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Git and GitHub</li>
+          <li>Visual Studio Code</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:student@example.com">student@example.com</a></p>
+        <p>GitHub: <a href="https://github.com/" target="_blank" rel="noopener noreferrer">My GitHub Profile</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Your Name</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
